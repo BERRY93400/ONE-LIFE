@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.local
+coverage/
+*.tsbuildinfo
+playwright-report/
+test-results/
+public/icons/icon-192.png
+public/icons/icon-512.png
+public/icons/icon-maskable-512.png
+public/icons/apple-touch-icon.png
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*

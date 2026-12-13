@@ -1,0 +1,30 @@
+.badge { display: inline-flex; border-radius: 999px; padding: 0.25rem 0.65rem; background: var(--surface-2); color: var(--accent); font-weight: 800; font-size: 0.82rem; }
+.hero { display: flex; justify-content: space-between; gap: 1rem; align-items: center; }
+.progress-ring { position: relative; width: 112px; min-width: 112px; text-align: center; display: grid; place-items: center; }
+.progress-ring svg { width: 112px; height: 112px; transform: rotate(-90deg); }
+.progress-ring circle { fill: none; stroke-width: 10; }
+.ring-bg { stroke: var(--surface-2); }
+.ring-value { stroke: var(--accent); stroke-linecap: round; }
+.progress-ring strong { position: absolute; top: 34px; font-size: 1.35rem; }
+.progress-ring span { position: absolute; top: 62px; color: var(--muted); font-size: 0.78rem; }
+.choice-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.65rem; }
+.choice { text-align: left; border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 18px; padding: 0.9rem; display: grid; gap: 0.25rem; }
+.choice span { color: var(--muted); font-size: 0.9rem; }
+.choice.selected, .score-picker button.selected { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, var(--surface)); }
+.score-picker div { display: flex; gap: 0.45rem; }
+.score-picker button { width: 48px; height: 48px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-weight: 800; }
+.postpone-box { margin-top: 1rem; border-top: 1px solid var(--border); padding-top: 1rem; display: grid; gap: 0.75rem; }
+.days-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.45rem; }
+.day { aspect-ratio: 1; display: grid; place-items: center; border-radius: 14px; background: var(--surface-2); color: var(--muted); font-weight: 800; }
+.day.done { background: var(--accent); color: #fff; }
+.stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; text-align: center; }
+.stats-grid div { display: grid; gap: 0.2rem; }
+.stats-grid strong { font-size: 2rem; }
+.stats-grid span { color: var(--muted); }
+.sync-card { display: flex; justify-content: space-between; gap: 1rem; align-items: center; margin-bottom: 1rem; }
+.empty { text-align: left; }
+@media (max-width: 560px) {
+  .hero, .sync-card { flex-direction: column; align-items: stretch; }
+  .bottom-nav button { font-size: 0.72rem; padding-inline: 0.1rem; }
+  .days-grid { grid-template-columns: repeat(5, 1fr); }
+}
