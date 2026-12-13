@@ -1,0 +1,2 @@
+-- Données fictives uniquement. Ne jamais mettre de données personnelles ici.
+-- Le seed est volontairement vide pour le Lot 1 : les tests créent leurs propres utilisateurs fictifs.
